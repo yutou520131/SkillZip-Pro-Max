@@ -1,0 +1,22 @@
+{
+  "source_dir": "results/skillopt_topics",
+  "snapshot": "best_skill.md",
+  "topics": [
+    "algebra",
+    "geometry",
+    "number_theory",
+    "combinatorics"
+  ],
+  "subskill_topic": "combinatorics",
+  "evolution": "SkillOpt, 6 generations per topic, each topic evolved independently",
+  "note": "Each specialist is copied verbatim from its evolution run. The repeated lines are what the independent runs each learned on their own; no redundancy was injected.",
+  "content_lines": 14,
+  "distinct_lines": 8,
+  "duplicate_rate": 0.4286,
+  "lines_in_more_than_one_file": 2,
+  "lines_in_every_file": 2,
+  "examples_shared_by_every_file": [
+    "read the problem carefully and solve it step by step.",
+    "end your reply with the final result on its own line as \\boxed{...}."
+  ]
+}
